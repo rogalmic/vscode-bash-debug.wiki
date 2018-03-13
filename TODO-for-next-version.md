@@ -1,3 +1,5 @@
+## 0.1.1
+
 - Update README.md 
   - New image
   - Info about non-interactive scripting only
@@ -11,3 +13,8 @@
   - deprecated parameters
 - Update CONTRIBUTION.md
   - ~~info about CI~~
+
+# 0.2.0
+
+- Show local variables in *VARIABLES* view
+- Enable source track when `source ../script.sh`
