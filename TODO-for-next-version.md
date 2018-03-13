@@ -2,7 +2,7 @@
 - [ ] Step into (F11) `source <path>`
 - [ ] Step into (F11) functions defined in `source`d scripts
 - Update README.md 
-  - [ ] Update GIF animation
+  - [x] Update GIF animation
   - [x] Info about non-interactive scripting only
 - Test
   - [x] Windows Wow6432
