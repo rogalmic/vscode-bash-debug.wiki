@@ -14,7 +14,7 @@
 - Update CONTRIBUTION.md
   - ~~info about CI~~
 
-# 0.2.0
+## 0.2.0
 
 - Show local variables in *VARIABLES* view
 - Enable source track when `source ../script.sh`
