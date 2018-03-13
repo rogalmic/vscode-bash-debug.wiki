@@ -1,0 +1,1 @@
+![build status](https://travis-ci.org/rogalmic/vscode-bash-debug.svg?branch=master)
