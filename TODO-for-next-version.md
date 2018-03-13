@@ -2,7 +2,7 @@
 - [ ] Step into (F11) `source <path>`
 - [ ] Step into (F11) functions defined in `source`d scripts
 - Update README.md 
-  - [ ] New image
+  - [ ] Update GIF animation
   - [x] Info about non-interactive scripting only
 - Test
   - [x] Windows Wow6432
@@ -14,6 +14,7 @@
   - [x] deprecated parameters
 - Update CONTRIBUTION.md
   - [x] info about CI
+- macOS: add validation of avoid use of [proctool](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
 
 ## 0.2.0
 - Show local variables in *VARIABLES* view
