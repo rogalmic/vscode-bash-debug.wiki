@@ -17,6 +17,7 @@
 - [ ] macOS: add validation of avoid use of [proctool](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
 
 ## 0.2.0 or later
+- Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]`
 - Show local variables in *VARIABLES* view
 - Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
-
+- Pass environment variables (c.f. `env` attribute in vscode-python)
