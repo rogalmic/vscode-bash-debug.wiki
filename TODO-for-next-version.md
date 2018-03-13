@@ -14,7 +14,7 @@
   - [x] deprecated parameters
 - Update CONTRIBUTION.md
   - [x] info about CI
-- macOS: add validation of avoid use of [proctool](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
+- [ ] macOS: add validation of avoid use of [proctool](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
 
 ## 0.2.0
 - Show local variables in *VARIABLES* view
