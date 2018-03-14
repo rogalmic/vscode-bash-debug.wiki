@@ -14,7 +14,7 @@
   - [x] deprecated parameters
 - Update CONTRIBUTION.md
   - [x] info about CI
-  - change name to [CONTRIBUTING.md](https://blog.github.com/2012-09-17-contributing-guidelines/)
+  - [ ] change name to [CONTRIBUTING.md](https://blog.github.com/2012-09-17-contributing-guidelines/)
 - [ ] macOS: add validation of avoid use of [proctool](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
 
 ## 0.2.0 or later
