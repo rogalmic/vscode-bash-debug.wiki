@@ -1,12 +1,12 @@
 ## 0.1.1
-- [ ] Step into (F11) `source <path>`
+- [x] Step into (F11) `source <path>`
 - [ ] Step into (F11) functions defined in `source`d scripts
 - Update README.md 
   - [x] Update GIF animation
   - [x] Info about non-interactive scripting only
 - Test
   - [x] Windows Wow6432
-  - [ ] Windows native
+  - [x] Windows native
   - [ ] Linux
   - [ ] macOS
 - Update CHANGELOG.md
@@ -15,7 +15,7 @@
 - Update CONTRIBUTING.md
   - [x] info about CI
   - [x] change name to [CONTRIBUTING.md](https://blog.github.com/2012-09-17-contributing-guidelines/)
-- [ ] macOS: add validation of avoid use of [proctool](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
+- [ ] macOS: add validation of avoid use of [proctol](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
 
 ## 0.2.0 or later
 - Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]`
