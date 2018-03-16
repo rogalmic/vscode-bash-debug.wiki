@@ -4,6 +4,7 @@
 - Update README.md 
   - [x] Update GIF animation
   - [x] Info about non-interactive scripting only
+  - [ ] Check if displaying GIF works correctly when vsix installed
 - Test
   - [x] Windows Wow6432
   - [x] Windows native
