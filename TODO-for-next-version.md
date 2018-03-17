@@ -9,14 +9,14 @@
   - [x] Windows Wow6432
   - [x] Windows native
   - [ ] Linux
-  - [ ] macOS
+  - [x] macOS
 - Update CHANGELOG.md
   - [x] new launch parameters
   - [x] deprecated parameters
 - Update CONTRIBUTING.md
   - [x] info about CI
   - [x] change name to [CONTRIBUTING.md](https://blog.github.com/2012-09-17-contributing-guidelines/)
-- [ ] macOS: add validation of avoid use of [proctol](http://proctools.sourceforge.net/)'s `pkill` (modify `validatePath()`)
+- [x] macOS: add validation of avoid use of [proctools](http://proctools.sourceforge.net/)' `pkill` (modify `validatePath()`)
 
 ## 0.2.0 or later
 - Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]`
