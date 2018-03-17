@@ -1,14 +1,14 @@
-## 0.1.1
+## 0.1.1 (Released)
 - [x] Step into (F11) `source <path>`
-- [ ] Step into (F11) functions defined in `source`d scripts
+- [x] Step into (F11) functions defined in `source`d scripts (needs verification)
 - Update README.md 
   - [x] Update GIF animation
   - [x] Info about non-interactive scripting only
-  - [ ] Check if displaying GIF works correctly when vsix installed
+  - [x] Check if displaying GIF works correctly when vsix installed
 - Test
   - [x] Windows Wow6432
   - [x] Windows native
-  - [ ] Linux
+  - [ ] Linux (needs verification)
   - [x] macOS
 - Update CHANGELOG.md
   - [x] new launch parameters
@@ -24,3 +24,4 @@
 - Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
 - Pass environment variables (c.f. `env` attribute in vscode-python)
 - Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
+
