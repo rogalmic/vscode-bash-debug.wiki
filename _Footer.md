@@ -1,4 +1,7 @@
+![issues](https://img.shields.io/github/issues/rogalmic/vscode-bash-debug.svg)
 ![build status](https://travis-ci.org/rogalmic/vscode-bash-debug.svg?branch=master)
 ![marketplace released version](https://vsmarketplacebadge.apphb.com/version/rogalmic.bash-debug.svg)
 ![marketplace install size](https://vsmarketplacebadge.apphb.com/installs-short/rogalmic.bash-debug.svg)
 ![marketplace rating](https://vsmarketplacebadge.apphb.com/rating/rogalmic.bash-debug.svg)
+![commit activity](https://img.shields.io/github/commit-activity/y/rogalmic/vscode-bash-debug.svg)
+![code size](https://img.shields.io/github/languages/code-size/rogalmic/vscode-bash-debug.svg)
