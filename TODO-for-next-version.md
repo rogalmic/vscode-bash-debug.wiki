@@ -8,7 +8,7 @@
 - Test
   - [x] Windows Wow6432
   - [x] Windows native
-  - [ ] Linux (needs verification)
+  - [x] Linux (Ubuntu 17.10)
   - [x] macOS
 - Update CHANGELOG.md
   - [x] new launch parameters
