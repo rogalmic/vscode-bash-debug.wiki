@@ -24,4 +24,5 @@
 - Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
 - Pass environment variables (c.f. `env` attribute in vscode-python)
 - Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
+- investigate usage of https://github.com/conventional-changelog/standard-version
 
