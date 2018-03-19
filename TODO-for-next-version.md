@@ -19,10 +19,11 @@
 - [x] macOS: add validation of avoid use of [proctools](http://proctools.sourceforge.net/)' `pkill` (modify `validatePath()`)
 
 ## 0.2.0 or later
-- Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]`
-- Show local variables in *VARIABLES* view
-- Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
-- Pass environment variables (c.f. `env` attribute in vscode-python)
-- Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
-- investigate usage of https://github.com/conventional-changelog/standard-version, or https://github.com/semantic-release/semantic-release 
+- [ ] Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]` (is this done?)
+- [ ] Show local variables in *VARIABLES* view
+- [ ] Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
+- [ ] Pass environment variables (c.f. `env` attribute in vscode-python)
+- [ ] Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
+- [x] investigate usage of https://github.com/conventional-changelog/standard-version, or https://github.com/semantic-release/semantic-release 
+- [ ] review travis config and [standarize release tag](https://github.com/rogalmic/vscode-bash-debug/commit/9c879020a637f4c08fcf796a2c30f0995865dbe2)
 
