@@ -18,9 +18,11 @@ EOF
 #!/bin/bash
 
 read -p "Are you sure? " -n 1 -r
-echo    # (optional) move to a new line
+
 if [[ $REPLY =~ ^[Yy]$ ]]
 then
     echo "success $1"  # prints success arg1 
 fi
 ```
+
+This is a workaround, might not work for some cases...
