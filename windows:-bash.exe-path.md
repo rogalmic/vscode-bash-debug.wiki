@@ -5,4 +5,4 @@ process.env.hasOwnProperty('PROCESSOR_ARCHITEW6432')
   : "C:\\Windows\\System32\\bash.exe";
 ```
 
-Currently (2018-08), simple `bash` call seems to do the trick, no need to use full path anymore.
+When using shell (cmd or powershell), simple `bash` call seems to do the trick, no need to use full path.
