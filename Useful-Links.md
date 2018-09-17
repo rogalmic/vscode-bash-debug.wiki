@@ -4,11 +4,11 @@
 
 [Project's source code](https://github.com/rogalmic/vscode-bash-debug/)
 
-[Continuous integration/deployment](https://travis-ci.org/rogalmic/vscode-bash-debug)
+[Continuous integration/deployment](https://travis-ci.org/rogalmic/vscode-bash-debug) in travis
 
 [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=rogalmic.bash-debug)
 
-[Test packages](https://github.com/rogalmic/vscode-bash-debug/releases)
+[Test packages](https://github.com/rogalmic/vscode-bash-debug/releases) from master branch
 
 ## External Links:
 
