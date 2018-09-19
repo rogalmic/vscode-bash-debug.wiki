@@ -29,8 +29,7 @@
 - [x] Download proper version of bashdb scripts and use it without installation (if possible), see Omnisharp download in Csharp plugin
 - [x] Fix pause functionality
 - [x] Remove polling (responsivity factor)
+- [x] Support for [conditional breakpoints](http://bashdb.sourceforge.net/bashdb.html#Set-Breaks) 
 - [ ] Show local variables in *VARIABLES* view
 - [ ] Pass environment variables (c.f. `env` attribute in vscode-python)
 - [ ] Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
-- [ ] Support for [conditional breakpoints](http://bashdb.sourceforge.net/bashdb.html#Set-Breaks) 
-
