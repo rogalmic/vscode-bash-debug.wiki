@@ -23,7 +23,7 @@
 - [x] Fix for automatic configuration when selected to enter script manually
 - [x] investigate usage of https://github.com/conventional-changelog/standard-version, or https://github.com/semantic-release/semantic-release 
 ## 0.3.0 or later
-- [x] review travis config and [standarize release tag](https://github.com/rogalmic/vscode-bash-debug/commit/9c879020a637f4c08fcf796a2c30f0995865dbe2)
+- [x] Review travis config and [standarize release tag](https://github.com/rogalmic/vscode-bash-debug/commit/9c879020a637f4c08fcf796a2c30f0995865dbe2)
 - [x] Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]` (is this done?)
 - [x] Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
 - [x] Download proper version of bashdb scripts and use it without installation (if possible), see Omnisharp download in Csharp plugin
@@ -33,3 +33,4 @@
 - [ ] Show local variables in *VARIABLES* view
 - [ ] Pass environment variables (c.f. `env` attribute in vscode-python)
 - [ ] Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
+- [ ] Investigate support `msys2` in Windows as a secondary solution to WSL 
