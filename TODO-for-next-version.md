@@ -22,7 +22,8 @@
 - [x] Fix for space in cwd folder path + other paths
 - [x] Fix for automatic configuration when selected to enter script manually
 - [x] investigate usage of https://github.com/conventional-changelog/standard-version, or https://github.com/semantic-release/semantic-release 
-## 0.3.0 or later
+
+## 0.3.0 
 - [x] Review travis config and [standarize release tag](https://github.com/rogalmic/vscode-bash-debug/commit/9c879020a637f4c08fcf796a2c30f0995865dbe2)
 - [x] Arguments with white-spaces; `arg: ["--opt", "some file name with spaces.txt"]` (is this done?)
 - [x] Debug interactive scripts (#37) (c.f. "External Terminal/Console" and "Integrated Terminal/Console" configurations in vscode-python)
@@ -30,6 +31,8 @@
 - [x] Fix pause functionality
 - [x] Remove polling (responsivity factor)
 - [x] Support for [conditional breakpoints](http://bashdb.sourceforge.net/bashdb.html#Set-Breaks) 
+
+## 0.4.0 or later
 - [ ] Show local variables in *VARIABLES* view
 - [ ] Pass environment variables (c.f. `env` attribute in vscode-python)
 - [ ] Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
