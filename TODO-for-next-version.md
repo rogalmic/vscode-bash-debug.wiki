@@ -34,6 +34,7 @@
 
 ## 0.4.0 or later
 - [ ] Show local variables in *VARIABLES* view
-- [ ] Pass environment variables (c.f. `env` attribute in vscode-python)
+- [ ] Pass environment variables (c.f. `env` attribute in vscode-python) (#100)
 - [ ] Quick debug a opening file, without workspace or without `launch.json` (c.f. [mock-debug](https://github.com/Microsoft/vscode-mock-debug/blob/master/src/extension.ts#L49))
-- [ ] Investigate support `msys2` in Windows as a secondary solution to WSL 
+- [ ] Investigate support `msys2` in Windows as a secondary solution to WSL (#99)
+- [ ] Investigate docker support via 2 ssh channels (script, debugger) (#101)
